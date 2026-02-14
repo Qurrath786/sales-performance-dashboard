@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sales Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Sales Performance Dashboard</h1>
+
+<div class="kpi">
+
+    <div class="card">
+        <h2>Total Sales</h2>
+        <p id="totalSales"></p>
+    </div>
+
+    <div class="card">
+        <h2>Total Profit</h2>
+        <p id="totalProfit"></p>
+    </div>
+
+    <div class="card">
+        <h2>Total Orders</h2>
+        <p id="totalOrders"></p>
+    </div>
+
+    <div class="card">
+        <h2>Profit Margin %</h2>
+        <p id="profitMargin"></p>
+    </div>
+
+</div>
+
+<h2>Sales by Region</h2>
+<canvas id="regionChart"></canvas>
+
+<h2>Sales by Category</h2>
+<canvas id="categoryChart"></canvas>
+
+<h2>Monthly Sales Trend</h2>
+<canvas id="monthlyChart"></canvas>
+
+<hr style="margin-top:40px;">
+
+<h2>📊 Key Insights</h2>
+
+<ul style="font-size:18px; line-height:1.8;">
+    <li>Central region has highest sales.</li>
+    <li>Technology category is most profitable.</li>
+    <li>November shows peak sales.</li>
+    <li>Some products generate consistent losses.</li>
+</ul>
+
+<script src="script.js"></script>
+
+</body>
+</html>
